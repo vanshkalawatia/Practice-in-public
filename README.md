@@ -6,8 +6,8 @@ A public repository documenting daily practice, problem-solving exercises, and s
 
 | Resource | Folder | Markdown File |
 | :--- | :--- | :--- |
-| **Practice Sheet** | [Open Practice Folder](./practice-sheet/) | [practice-sheet.md](./practice-sheet/practice-sheet.md) |
-| **Question Sheet** | [Open Question Folder](./question-sheet/) | [question-sheet.md](./question-sheet/question-sheet.md) |
+| **Practice Sheet** | [Open Practice Folder](./Strings/) | [practice-sheet.md](./Strings/practice-sheet.md) |
+| **Question Sheet** | [Open Question Folder](./datatype/) | [question-sheet.md](./datatype/question-sheet.md) |
 
 ## Repository Structure
 
