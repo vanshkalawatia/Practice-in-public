@@ -14,7 +14,7 @@ A public repository documenting daily practice, problem-solving exercises, and s
 ```text
 Practice-in-public/
 ├── README.md
-├── practice-sheet/
-│   └── practice-sheet.md
-└── question-sheet/
-    └── question-sheet.md
+├── Strings/
+│   └── Practise-sheet.md
+└── datatype/
+    └── question_sheet.md
