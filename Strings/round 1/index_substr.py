@@ -3,18 +3,12 @@
 string = "Banana"
 substrin = "ana"
 
-start = 0
+lensub = len(substrin)
 
 index = []
 
-for i in range(len(string)):
-    if string[i] == substrin[start]:
-        if start == len(substrin) - 1:
-            index.append(i - start)
-            start = 0
-        else:
-            start += 1
-    else:
-        start = 0
+for i in range(len(string) - lensub + 1):
+    if string[i : i + lensub] == substrin:
+        index.append(i)
 
 print(index)
